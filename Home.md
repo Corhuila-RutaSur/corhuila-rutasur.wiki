@@ -25,4 +25,6 @@ La primera versión utiliza una arquitectura por capas:
 Controller → Service → Repository → PostgreSQL
 ```
 
-Consulta [Arquitectura V1](Arquitectura-V1) para conocer las responsabilidades de cada capa y [Guía de desarrollo](Guia-de-Desarrollo) para el flujo de trabajo.
+Consulta [Arquitectura V1](Arquitectura-V1) para conocer las responsabilidades de cada capa, [Guía de desarrollo](Guia-de-Desarrollo) para el flujo de trabajo e [Instalación y ejecución local](Instalacion-y-Ejecucion-Local) para iniciar el proyecto.
+
+El comportamiento del producto se define en las [Especificaciones V1](Especificaciones-V1), mientras que el modelo persistente se explica en [Modelo de datos V1](Modelo-de-Datos-V1). Las reglas de interfaz se resumen en [Componentes reutilizables del frontend](Componentes-Reutilizables-Frontend).
