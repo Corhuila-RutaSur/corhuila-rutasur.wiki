@@ -18,5 +18,6 @@ Los documentos editables viven en `docs/specs/` dentro del repositorio principal
 | 010 — Estados del dominio | Estados y transiciones permitidas. |
 | 011 — Autenticación y sesiones | Acceso público, JWT, refresh tokens rotables y cierre de sesión. |
 | 012 — Gobierno de la documentación | Mantenimiento obligatorio de README, specs, modelo, API y Wiki. |
+| 013 — Gestión de usuarios | Registro, datos únicos, perfil e inactivación lógica. |
 
 Antes de desarrollar una funcionalidad, se debe leer la especificación correspondiente y actualizarla si cambia el comportamiento público.

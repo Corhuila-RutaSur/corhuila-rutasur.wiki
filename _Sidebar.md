@@ -1,6 +1,27 @@
 ## RutaSur
 
 - [Inicio](Home)
+
+## Arquitectura V2
+
+- [ADR-002 Migración a microservicios](ADR-002-Migracion-a-Microservicios)
+- [ADR-003 Pago explícito](ADR-003-Pago-Explicito-Posterior-a-Reserva)
+- [ADR-004 Plataforma AWS objetivo](ADR-004-Plataforma-AWS-Objetivo)
+- [C4 y arquitectura de contenedores](Arquitectura-V2-Microservicios)
+- [Modelo de datos V2](Modelo-de-Datos-V2)
+- [Flujo de reserva V2](Flujo-Creacion-Reserva-V2)
+- [Secuencia de reserva V2](Secuencia-Creacion-Reserva-V2)
+- [Clases de Reservas V2](Clases-Reserva-V2)
+- [Eventos V2](Eventos-V2)
+- [Especificaciones V2](Especificaciones-V2)
+- [Seguridad de borde V2](Especificacion-013-Seguridad-de-Borde-y-Autorizacion-Distribuida-V2)
+- [Trazabilidad V1 → V2](Trazabilidad-V1-V2)
+- [Estándares V2](Estandares-V2)
+- [Ejecución local V2](Ejecucion-Local-V2)
+- [Carga de datos de prueba V2](Carga-de-Datos-de-Prueba-V2)
+
+## V1 · Histórico
+
 - [Arquitectura V1](Arquitectura-V1)
 - [Guía de desarrollo](Guia-de-Desarrollo)
 - [Instalación y ejecución local](Instalacion-y-Ejecucion-Local)
@@ -14,6 +35,7 @@
 - [Base de datos y migraciones](Base-de-Datos-y-Migraciones)
 - [Estándares de desarrollo](Estandares-de-Desarrollo)
 - [ADR 001 Arquitectura por capas](ADR-001-Arquitectura-por-Capas)
+- [Sobre el histórico V1](V1-Historico)
 
 ## Especificaciones V1
 
@@ -30,3 +52,4 @@
 - [010 Estados](Especificacion-010-Estados-del-Dominio)
 - [011 Autenticación](Especificacion-011-Autenticacion-y-Sesiones)
 - [012 Gobierno documental](Especificacion-012-Gobierno-Documentacion)
+- [013 Gestión de usuarios](Especificacion-013-Gestion-de-Usuarios)

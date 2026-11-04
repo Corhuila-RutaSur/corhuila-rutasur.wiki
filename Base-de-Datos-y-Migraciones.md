@@ -24,3 +24,7 @@ Las migraciones viven en `apps/api/src/main/resources/db/migration/`. Una migrac
 
 Todas las tablas y columnas de las migraciones incluyen comentarios PostgreSQL (`COMMENT ON`). Estos se pueden consultar desde pgAdmin y otras herramientas para entender el propósito de cada elemento sin salir de la base de datos.
 
+# Migraciones de imágenes V2
+
+La migración V7 de Catálogo añade estado lógico, fecha de actualización, índice de consulta y el índice parcial que garantiza una única imagen de portada activa. La migración V4 de Consultas crea la proyección reconstruible de imágenes; no tiene llaves foráneas hacia Catálogo porque cada microservicio es dueño de su base de datos.
+

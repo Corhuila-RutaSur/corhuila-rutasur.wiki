@@ -64,3 +64,14 @@ El frontend queda disponible en `http://localhost:4200`.
 3. Abre el frontend en el navegador.
 
 Si una migración falla, no modifiques una versión Flyway ya ejecutada; crea una migración nueva para el cambio requerido.
+
+## Datos de prueba V1: experiencia reservable
+
+1. Inicia sesión con `admin@rutasur.local` y contraseña `RutaSurAdmin2026!`.
+2. En Swagger, usa **Authorize** con `Bearer <data.accessToken>`.
+3. Crea una experiencia en `POST /api/v1/experiencias`, con un tipo y creador válidos. En una base nueva, `tipoExperienciaId: 1` es `ASTROTURISMO` y `creadoPorUsuarioId: 1` es el administrador.
+4. Crea uno o más servicios en `POST /api/v1/experiencias/{experienciaId}/servicios`.
+5. Crea una salida con estado `ABIERTA` en `POST /api/v1/experiencias/{experienciaId}/salidas`.
+6. Programa cada servicio de esa salida con precio y cupos en `POST /api/v1/salidas/{salidaId}/programaciones`.
+
+El detalle completo de JSON, campos y verificaciones se mantiene junto al código del legado en el [README de legacy-v1](https://github.com/Corhuila-RutaSur/corhuila-rutasur/blob/main/apps/api/legacy-v1/README.md).

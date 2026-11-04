@@ -74,6 +74,14 @@ El catalogo inicial y sus reglas de uso estan documentados en `docs/architecture
 6. Un interceptor central agrega autenticación a rutas protegidas y otro normaliza errores HTTP cuando corresponda.
 7. Ningún token, refresh token o secreto se escribe en logs, plantillas, URLs o almacenamiento inseguro.
 
+## Transición local V2
+
+En producción, Angular consumirá un único API Gateway. Mientras este borde no exista en el entorno académico local, `core/config/api.config.ts` concentra las rutas directas: Identidad `8091`, Catálogo `8092`, Reservas `8093`, Pagos `8094` y Consultas `8097`. Los componentes nunca construyen URLs de microservicios.
+
+El catálogo y detalle públicos provienen de Consultas. Al elegir una salida, el detalle solicita disponibilidad, servicios y actividades programadas; al confirmar, envía sus UUID a Reservas. El pago simulado se procesa en Pagos y **Mis reservas** consulta el historial por `usuarioId` en Reservas. Catálogo recibe la administración de experiencias e imágenes multipart. La disponibilidad mostrada es informativa: Reservas sigue siendo la autoridad ACID que valida cupos al crear la reserva.
+
+El configurador administrativo tampoco usa V1: los servicios de una experiencia se crean y listan en Catálogo; las salidas y la programación de servicios con precio/cupos se crean y listan en Reservas.
+
 ## Guards y rutas
 
 1. Las funcionalidades se cargan de forma diferida cuando el flujo lo permita.
