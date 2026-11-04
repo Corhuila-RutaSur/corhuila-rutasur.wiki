@@ -2,7 +2,7 @@
 
 Esta es la vista C4 de contenedores con despliegue objetivo en AWS. No describe una secuencia de negocio: muestra entrada, red, balanceo, cómputo, datos, mensajería y operación. La ejecución actual sigue siendo local; AWS define el diseño empresarial de la V2.
 
-![Vista de despliegue AWS de RutaSur V2](images/despliegue-aws-v2.svg)
+![Vista de despliegue AWS de RutaSur V2](images/despliegue-aws-v2.png)
 
 [Abrir diagrama editable en Draw.io](images/despliegue-aws-v2.drawio)
 

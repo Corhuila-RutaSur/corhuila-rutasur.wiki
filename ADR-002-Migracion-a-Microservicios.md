@@ -14,7 +14,7 @@ RutaSur V2 se organizará en microservicios de **Identidad, Catálogo, Reservas,
 
 Cada microservicio usa arquitectura hexagonal: adaptadores de entrada, casos de uso, dominio, puertos y adaptadores de salida. CQRS se usa selectivamente para consultas que requieren composición o escala. SNS/SQS, emulado localmente con Floci, distribuye eventos mediante outbox e inbox.
 
-![Vista de despliegue AWS](images/despliegue-aws-v2.svg)
+![Vista de despliegue AWS](images/despliegue-aws-v2.png)
 
 ## Razones principales
 

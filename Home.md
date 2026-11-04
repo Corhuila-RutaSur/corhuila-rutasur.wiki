@@ -13,7 +13,7 @@ RutaSur es una plataforma turística para descubrir experiencias, configurar ser
 
 RutaSur V2 separa los dominios de Identidad, Catálogo, Reservas, Pagos, Operación, Notificaciones y Consultas. Cada servicio posee sus datos y migraciones; no comparte tablas ni transacciones con otro servicio. El catálogo puede escalar para lectura sin multiplicar la capacidad de reservas o pagos.
 
-![Vista de despliegue AWS de RutaSur V2](images/despliegue-aws-v2.svg)
+![Vista de despliegue AWS de RutaSur V2](images/despliegue-aws-v2.png)
 
 ### Principios de diseño
 
